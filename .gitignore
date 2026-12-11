@@ -1,0 +1,14 @@
+# Python virtual environments
+env/
+venv/
+.venv/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local settings
+.env
